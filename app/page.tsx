@@ -82,7 +82,7 @@ const projects: Project[] = [
       es: "Una solución completa de tecnología educativa (EdTech) construida con MERN. Incluye pasarela de pago para cursos, reproducción y seguimiento de módulos de video interactivos, un generador automatizado de certificados de finalización y cuestionarios calificados en tiempo real.",
       en: "An end-to-end EdTech solution built on the MERN stack. Features structured course purchasing, interactive video playback modules, real-time graded quiz systems, and automated certificate generation upon course completion.",
     },
-    url: "https://lms-client-plum-ten.vercel.app/",
+    url: "https://brainera-lms-app.vercel.app/",
     media: [
       "/projects/brainera/landing.png",
     ],
@@ -159,57 +159,57 @@ const experiences: Array<{
   bullets: Localised[];
   stack: string[];
 }> = [
-  {
-    role: { es: "Desarrollador Full Stack", en: "Full Stack Developer" },
-    company: "Platinum Tech",
-    period: { es: "16 de marzo de 2026 — 15 de julio de 2026", en: "March 16, 2026 — July 15, 2026" },
-    location: { es: "Surat, Gujarat, India", en: "Surat, Gujarat, India" },
-    summary: {
-      es: "Trabajé como desarrollador Full Stack contribuyendo al diseño, desarrollo, pruebas y mantenimiento de aplicaciones web robustas.",
-      en: "Contributed to the design, development, testing, and maintenance of web applications using modern full-stack web technologies.",
+    {
+      role: { es: "Desarrollador Full Stack", en: "Full Stack Developer" },
+      company: "Platinum Tech",
+      period: { es: "16 de marzo de 2026 — 15 de julio de 2026", en: "March 16, 2026 — July 15, 2026" },
+      location: { es: "Surat, Gujarat, India", en: "Surat, Gujarat, India" },
+      summary: {
+        es: "Trabajé como desarrollador Full Stack contribuyendo al diseño, desarrollo, pruebas y mantenimiento de aplicaciones web robustas.",
+        en: "Contributed to the design, development, testing, and maintenance of web applications using modern full-stack web technologies.",
+      },
+      bullets: [
+        {
+          es: "Desarrollo de módulos e interfaces de usuario altamente responsivas con React y Next.js.",
+          en: "Developed highly responsive user interfaces and modular layouts using React and Next.js."
+        },
+        {
+          es: "Colaboración en la escritura de código limpio y estructurado de alta calidad siguiendo mejores prácticas.",
+          en: "Collaborated on writing clean, structured, high-quality code adhering to industry standards."
+        },
+        {
+          es: "Diseño de APIs RESTful utilizando Node, Express y bases de datos SQL / NoSQL.",
+          en: "Designed and developed robust RESTful APIs using Node, Express, and SQL/NoSQL databases."
+        }
+      ],
+      stack: ["React", "Next.js", "Node.js", "Express.js", "TypeScript", "SQL", "MongoDB"],
     },
-    bullets: [
-      {
-        es: "Desarrollo de módulos e interfaces de usuario altamente responsivas con React y Next.js.",
-        en: "Developed highly responsive user interfaces and modular layouts using React and Next.js."
+    {
+      role: { es: "Desarrollador Full Stack Pasante", en: "Full Stack Developer Intern" },
+      company: "Platinum Tech",
+      period: { es: "15 de diciembre de 2025 — 15 de marzo de 2026", en: "December 15, 2025 — March 15, 2026" },
+      location: { es: "Surat, Gujarat, India", en: "Surat, Gujarat, India" },
+      summary: {
+        es: "Completé una pasantía intensiva de 3 meses construyendo aplicaciones web completas utilizando el stack MERN.",
+        en: "Completed an intensive internship focusing on MERN stack web applications and API architectures."
       },
-      {
-        es: "Colaboración en la escritura de código limpio y estructurado de alta calidad siguiendo mejores prácticas.",
-        en: "Collaborated on writing clean, structured, high-quality code adhering to industry standards."
-      },
-      {
-        es: "Diseño de APIs RESTful utilizando Node, Express y bases de datos SQL / NoSQL.",
-        en: "Designed and developed robust RESTful APIs using Node, Express, and SQL/NoSQL databases."
-      }
-    ],
-    stack: ["React", "Next.js", "Node.js", "Express.js", "TypeScript", "SQL", "MongoDB"],
-  },
-  {
-    role: { es: "Desarrollador Full Stack Pasante", en: "Full Stack Developer Intern" },
-    company: "Platinum Tech",
-    period: { es: "15 de diciembre de 2025 — 15 de marzo de 2026", en: "December 15, 2025 — March 15, 2026" },
-    location: { es: "Surat, Gujarat, India", en: "Surat, Gujarat, India" },
-    summary: {
-      es: "Completé una pasantía intensiva de 3 meses construyendo aplicaciones web completas utilizando el stack MERN.",
-      en: "Completed an intensive internship focusing on MERN stack web applications and API architectures."
-    },
-    bullets: [
-      {
-        es: "Desarrollo de APIs RESTful integradas con MongoDB y Express.",
-        en: "Built and deployed robust RESTful APIs integrated with MongoDB and Express.js."
-      },
-      {
-        es: "Implementación de mecanismos seguros de autenticación mediante JSON Web Tokens (JWT).",
-        en: "Implemented secure authentication and authorization flows utilizing JSON Web Tokens (JWT)."
-      },
-      {
-        es: "Optimización del rendimiento de la base de datos y diseño de esquemas eficientes.",
-        en: "Optimized database query performance and designed efficient schemas for real-world projects."
-      }
-    ],
-    stack: ["MongoDB", "Express.js", "React", "Node.js", "JWT", "REST APIs"],
-  }
-];
+      bullets: [
+        {
+          es: "Desarrollo de APIs RESTful integradas con MongoDB y Express.",
+          en: "Built and deployed robust RESTful APIs integrated with MongoDB and Express.js."
+        },
+        {
+          es: "Implementación de mecanismos seguros de autenticación mediante JSON Web Tokens (JWT).",
+          en: "Implemented secure authentication and authorization flows utilizing JSON Web Tokens (JWT)."
+        },
+        {
+          es: "Optimización del rendimiento de la base de datos y diseño de esquemas eficientes.",
+          en: "Optimized database query performance and designed efficient schemas for real-world projects."
+        }
+      ],
+      stack: ["MongoDB", "Express.js", "React", "Node.js", "JWT", "REST APIs"],
+    }
+  ];
 
 function pick<T>(loc: { es: T; en: T }, lang: Lang): T {
   return loc[lang];
@@ -269,18 +269,18 @@ export default function Home() {
           <div className="flex items-center gap-2 pointer-events-auto">
             <SeasonPicker />
             <span className="hidden md:inline-flex">
-            <a
-              href="https://github.com/Krish-kalsariya"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor="hover"
-              className="frost-btn !py-1.5 !px-3 !text-xs"
-            >
-              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden>
-                <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
-              </svg>
-              <span>GitHub</span>
-            </a>
+              <a
+                href="https://github.com/Krish-kalsariya"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="hover"
+                className="frost-btn !py-1.5 !px-3 !text-xs"
+              >
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden>
+                  <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
             </span>
             <LanguagePicker />
           </div>
@@ -552,9 +552,8 @@ export default function Home() {
             >
               <span
                 aria-hidden
-                className={`watermark hidden md:block top-1/2 -translate-y-1/2 ${
-                  p.align === "left" ? "right-[-2vw]" : "left-[-2vw]"
-                }`}
+                className={`watermark hidden md:block top-1/2 -translate-y-1/2 ${p.align === "left" ? "right-[-2vw]" : "left-[-2vw]"
+                  }`}
               >
                 {p.num}
               </span>
@@ -564,10 +563,10 @@ export default function Home() {
                   p.align === "left"
                     ? "max-w-xl relative"
                     : // Right-aligned cards get extra right padding on md+ so
-                      // the action buttons ("Ver más") don't sit under the
-                      // fixed SectionNav dots on the right edge. On mobile they
-                      // collapse to a normal left-aligned full-width card.
-                      "max-w-xl relative md:ml-auto md:text-right md:mr-16 lg:mr-24"
+                    // the action buttons ("Ver más") don't sit under the
+                    // fixed SectionNav dots on the right edge. On mobile they
+                    // collapse to a normal left-aligned full-width card.
+                    "max-w-xl relative md:ml-auto md:text-right md:mr-16 lg:mr-24"
                 }
               >
                 <Reveal>
