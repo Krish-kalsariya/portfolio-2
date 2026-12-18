@@ -151,33 +151,6 @@ const projects: Project[] = [
   {
     num: "05",
     name: {
-      es: "Krish Kalsariya | Portafolio Full Stack",
-      en: "Krish Kalsariya | Full Stack Developer Portfolio",
-    },
-    stack: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "MERN Stack",
-    ],
-    desc: {
-      es: "Portafolio personal que muestra mis habilidades técnicas, experiencia profesional, proyectos MERN Stack y trabajo de desarrollo web.",
-      en: "Explore my personal portfolio showcasing my technical skills, professional experience, MERN Stack projects, and web development work.",
-    },
-    details: {
-      es: "Un portafolio personal completo diseñado para presentar mi trayectoria como desarrollador Full Stack, incluyendo proyectos con el stack MERN, experiencia profesional y habilidades técnicas clave.",
-      en: "A comprehensive personal portfolio built to showcase my journey as a Full Stack Developer, highlighting MERN Stack applications, professional experience, and core technical skills.",
-    },
-    url: "https://kalsariya-krish.vercel.app/",
-    media: [],
-    highlights: ["react", "nextdotjs", "typescript", "tailwindcss"],
-    align: "left",
-    section: "project3",
-  },
-  {
-    num: "06",
-    name: {
       es: "MeridianX Trade | Sitio Web de Importación y Exportación",
       en: "MeridianX Trade | Import & Export Business Website",
     },
@@ -196,13 +169,15 @@ const projects: Project[] = [
       en: "A corporate web platform tailored for international import and export trading, featuring a business-focused presentation, responsive layout, and clear navigation for global clients.",
     },
     url: "https://meridianxtrade.vercel.app/",
-    media: [],
+    media: [
+      "/projects/meridianxtrade/landing.png",
+    ],
     highlights: ["react", "nextdotjs", "tailwindcss", "javascript"],
-    align: "right",
-    section: "project4",
+    align: "left",
+    section: "project3",
   },
   {
-    num: "07",
+    num: "06",
     name: {
       es: "Krish Kalsariya | Portafolio de Desarrollador",
       en: "Krish Kalsariya | Developer Portfolio",
@@ -223,13 +198,15 @@ const projects: Project[] = [
       en: "A personal developer portfolio focused on presenting my professional profile, technical expertise, and web development journey with a clean and responsive interface.",
     },
     url: "https://krish-kalsariya.vercel.app/",
-    media: [],
+    media: [
+      "/projects/krish-kalsariya/landing.png",
+    ],
     highlights: ["react", "tailwindcss", "javascript", "html5", "css"],
-    align: "left",
-    section: "project3",
+    align: "right",
+    section: "project4",
   },
   {
-    num: "08",
+    num: "07",
     name: {
       es: "Pixo | Plataforma Moderna de Juegos de Rompecabezas",
       en: "Pixo | Modern Puzzle Games Platform",
@@ -250,13 +227,15 @@ const projects: Project[] = [
       en: "An interactive web-based puzzle gaming platform built with a focus on smooth gameplay, intuitive controls, and a modern, engaging user interface.",
     },
     url: "https://pixo-games.vercel.app/",
-    media: [],
+    media: [
+      "/projects/pixo-games/landing.png",
+    ],
     highlights: ["react", "javascript", "tailwindcss", "html5", "css"],
-    align: "right",
-    section: "project4",
+    align: "left",
+    section: "project3",
   },
   {
-    num: "09",
+    num: "08",
     name: {
       es: "ZenDocs | Espacio de Trabajo de Documentos con IA",
       en: "ZenDocs | AI Document Workspace",
@@ -277,13 +256,15 @@ const projects: Project[] = [
       en: "An intelligent AI-powered document workspace engineered to streamline document creation, organization, and editing tasks through a clean, user-friendly interface.",
     },
     url: "https://zendocs.vercel.app/",
-    media: [],
+    media: [
+      "/projects/zendocs/landing.png",
+    ],
     highlights: ["react", "nextdotjs", "typescript", "tailwindcss", "nodedotjs"],
-    align: "left",
-    section: "project3",
+    align: "right",
+    section: "project4",
   },
   {
-    num: "10",
+    num: "09",
     name: {
       es: "Shree Hari RMS | Sistema de Gestión",
       en: "Shree Hari RMS | Management System",
@@ -304,10 +285,12 @@ const projects: Project[] = [
       en: "A web-based management system built to digitize operational processes and streamline daily workflows with an organized, efficient user experience.",
     },
     url: "https://shree-hari-sable.vercel.app/",
-    media: [],
+    media: [
+      "/projects/shree-hari/landing.png",
+    ],
     highlights: ["react", "nodedotjs", "express", "mongodb", "tailwindcss"],
-    align: "right",
-    section: "project4",
+    align: "left",
+    section: "project3",
   },
 ];
 
