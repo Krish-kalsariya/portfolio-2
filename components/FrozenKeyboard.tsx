@@ -305,7 +305,7 @@ function installAudioUnlock() {
   audioUnlockInstalled = true;
   const unlock = () => {
     if (audioCtx && audioCtx.state === "suspended") {
-      audioCtx.resume().catch(() => {});
+      audioCtx.resume().catch(() => { });
     }
     window.removeEventListener("pointerdown", unlock);
     window.removeEventListener("keydown", unlock);
@@ -356,7 +356,7 @@ function playKeyClick(seed = 0) {
     }
     const ctx = audioCtx;
     if (ctx.state === "suspended") {
-      ctx.resume().catch(() => {});
+      ctx.resume().catch(() => { });
       return;
     }
     const trigger = () => {
@@ -765,9 +765,9 @@ function Keyboard({ mobile }: { mobile: boolean }) {
         <Suspense fallback={null}>
           <group
             //position={[-2.6, -0.5, 0.9]}
-            position={[-1.7,0,1.5]}
+            position={[-1.7, 0, 1.5]}
             //rotation={[-0.8, Math.PI * -0.1  , Math.PI * 4.33]}
-            rotation={[-1,0.2,1.03]}
+            rotation={[-1, 0.2, 1.03]}
           >
             {/* No <Center>: Text3D renders with its first letter anchored
                 at the group's origin (X=0) and baseline at Y=0. So the first
@@ -825,9 +825,9 @@ export default function FrozenKeyboard({
           ? { position: [0, 2.0, 9.0], fov: 26 }
           : { position: [1.5, 3.6, 11], fov: 22 }
       }
-      dpr={mobile ? [1, 1.5] : [1, 2]}
+      dpr={mobile ? [1, 1.25] : [1, 1.5]}
       gl={{
-        antialias: true,
+        antialias: !mobile,
         alpha: true,
         powerPreference: "high-performance",
       }}

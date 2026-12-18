@@ -32,7 +32,7 @@ export default function FrozenBackground() {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     let w = window.innerWidth;
     let h = window.innerHeight;
 
